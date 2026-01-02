@@ -1,0 +1,51 @@
+{
+  "background_color": "#ffffff",
+  "description": "My duka online",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "E-ONLINE",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "E-ONLINE",
+  "start_url": "/",
+  "theme_color": "#ff4500",
+  "icons": [
+    {
+      "src": "https://www.mydukaonline.com/favicon.ico",
+      "type": "image/x-icon",
+      "isSquare": false,
+      "isPng": false,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 0,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    },
+    {
+      "src": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_tO9kVAtM8eeDrmvpbDg5xECXjQpB8qiQntHW6MHWEApgn5dOWt8p7PHrSIDkNenpqnmY520obIHxi14C0-Pc94fw4=w1600",
+      "type": "image/jpeg",
+      "sizes": "1280x1280",
+      "isSquare": true,
+      "isPng": false,
+      "isWebp": false,
+      "isJpg": true,
+      "width": 1280,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    },
+    {
+      "src": "https://www.mydukaonline.com/favicon.ico",
+      "type": "image/x-icon",
+      "isSquare": false,
+      "isPng": false,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 0,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    }
+  ]
+}
